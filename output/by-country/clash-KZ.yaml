@@ -4,30 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇴 MO 01 - xiaohe
-  server: hp.cpminig.com
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
+  server: 185.224.210.89
   port: 443
   udp: true
   type: vless
-  uuid: 725704a8-9fac-4151-9457-54aa81791643
-  flow: xtls-rprx-vision
+  uuid: 9f8eb995-e392-41e8-94c4-ba8d84c96030
   tls: true
   reality-opts:
-    public-key: b0TDWhxnBZIjjv73j1MWmbdzHB-93HLHvOZ1BeNRCFs
-    short-id: fb6f1ba0
-  servername: www.apple.com
+    public-key: UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg
+    short-id: '31'
+  servername: google.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇴 MO 01 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇴 MO 01 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
 rules:
 - MATCH,PROXIES
