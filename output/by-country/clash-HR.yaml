@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
-  server: 45.95.169.44
+  server: shop-2pbd.sagereef.org
   port: 443
   udp: true
   type: vless
