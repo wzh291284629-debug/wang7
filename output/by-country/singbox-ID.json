@@ -14,7 +14,7 @@
     {
       "type": "vless",
       "tag": "🇮🇩 印尼 (Indonesia) 02 - xiaohe",
-      "server": "87.229.48.7",
+      "server": "87.229.48.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -35,19 +35,6 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 03 - xiaohe",
-      "server": "87.229.48.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 04 - xiaohe",
       "server": "87.229.48.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -60,8 +47,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
-      "server": "87.229.48.16",
+      "tag": "🇮🇩 印尼 (Indonesia) 04 - xiaohe",
+      "server": "87.229.48.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -70,7 +57,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -81,9 +68,22 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 06 - xiaohe",
+      "tag": "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
       "server": "87.229.48.6",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇩 印尼 (Indonesia) 06 - xiaohe",
+      "server": "87.229.48.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -106,6 +106,46 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 08 - xiaohe",
+      "server": "23.27.98.35",
+      "server_port": 443,
+      "uuid": "d50a4001-5263-4e79-be17-9a8e39aa2bcc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ins.burmy.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 09 - xiaohe",
+      "server": "188.164.248.143",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -116,7 +156,9 @@
         "🇮🇩 印尼 (Indonesia) 04 - xiaohe",
         "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
         "🇮🇩 印尼 (Indonesia) 06 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 07 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 07 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 08 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 09 - xiaohe"
       ]
     },
     {
@@ -129,7 +171,9 @@
         "🇮🇩 印尼 (Indonesia) 04 - xiaohe",
         "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
         "🇮🇩 印尼 (Indonesia) 06 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 07 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 07 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 08 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 09 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
